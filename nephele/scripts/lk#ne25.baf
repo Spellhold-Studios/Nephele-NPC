@@ -64,7 +64,7 @@ IF
     Global("LK#NephToBFriendTalks_saradush","GLOBAL",0)
 THEN
   RESPONSE #100
-    SetGlobalTimer("LK#NephToBFriendTalksTimer","GLOBAL",1800)
+    RealSetGlobalTimer("LK#NephToBFriendTalksTimer","GLOBAL",1800)
     SetGlobal("LK#NephToBFriendTalks_saradush","GLOBAL",1)
 END
 

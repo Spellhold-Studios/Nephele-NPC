@@ -1,4 +1,4 @@
-![Latest Release](https://img.shields.io/github/v/release/spellholdstudios/Nephele_NPC?include_prereleases&color=darkred)<a name="top" id="top">
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Nephele-NPC?include_prereleases&color=darkred)<a name="top" id="top">
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20Mac%20%7C%20linux&color=informational)
 ![Language](https://img.shields.io/static/v1?label=language&message=English&color=limegreen)
 
@@ -12,7 +12,7 @@
 
 **Author:** K'aeloree  
 **Mod Forum:** <a href="http://www.shsforums.net/forum/608-nephele/">Nephele NPC</a><br /><br />
-<a href="https://spellholdstudios.github.io/readmes/nephele_readme.html">Read the Readme</a><br /><br />
+<a href="nephele/nephele_readme.html">View the bundled HTML readme</a><br /><br />
 
 
 <div align="center">

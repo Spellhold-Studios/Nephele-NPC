@@ -6,7 +6,7 @@
 CLERIC OF YONDALLA: Yondalla is the creator of the halfling race and matriarch of not only the halfling pantheon, but of the whole race itself. With her charming personality and friendly demeanor she is an example to all halflings, who share her curiosity, loyalty and sense of mischief. Despite her widespread worship among halflings and her central role in their society, her temples are unusually rare. Those that do exist are designed to look like a well-hidden halfling burrow-home, and are filled with weapons and food so that the communities that surround them can hold out against possible invaders. Her clergy are afforded much respect by the followers of other gods for their defensive capabilities in spite of their small stature.
 
 ADVANTAGES:
-May cast "Yondalla's Good Berries" once a day
+May cast "Yondalla's Goodberries" once a day
 At level 10 is given "Yondalla's Embrace", which works like the "Entangle" druid spell
 At level 12 is given "Yondalla's Breath", which works like the "Zone of Sweet Air" cleric spell
 
@@ -58,7 +58,7 @@ Restricted to Lawful/Neutral Good and Lawful Neutral characters~
 @47   = ~Dear, I think I could do with some healing...~ []
 @48   = ~After Nephele's adventures with <CHARNAME>, she declared it was time for her to settle down again. She took on the role of grandmother once more, and spent many years amongst those she loved most. After her hundred and fiftieth birthday, however, she grew gravely ill. A feast was held in her honor, with appearances by many dignitaries, nobles and old friends Nephele had met in her long life, and it was to them the aging mother of seven gave her last speech. She spoke of her children, her beloved Davrin, her travels and of <CHARNAME>, the <PRO_MANWOMAN> she fondly recalled as her friend and <PRO_SONDAUGHTER> in everything but blood. She died a heroine, beloved by many whom she had shared her life with.~
 @49   = ~After Nephele's adventures with <CHARNAME>, she declared it was time for her to settle down again. She took on the role of grandmother once more, and spent many years amongst those she loved most. After her hundred and fiftieth birthday, however, she grew gravely ill. A feast was held in her honor, with appearances by many dignitaries, nobles and old friends Nephele had met in her long life, including her great friend, <CHARNAME>. It was to these the aged mother gave her last speech. She spoke of her children, her beloved Davrin, her travels and of <CHARNAME>, the <PRO_MANWOMAN> she fondly recalled as her friend and <PRO_SONDAUGHTER> in everything but blood. She died a heroine, beloved by many whom she had shared her life with.~
-@50   = ~Yondalla's Good Berries~
+@50   = ~Yondalla's Goodberries~
 @51   = ~Yondalla's Goodberries (Alteration, Evocation)
 Level: 2
 Sphere: Plant 
@@ -89,9 +89,9 @@ Casting Time: 3
 Area of Effect: Special
 Saving Throw: None
 
-Zone of Sweet Air repels all noxious elements from poisonous vapors (including magically created vapors such as Cloudkill).  This spell will dismiss all clouds in the entire area that the caster is currently in.  The spell offers no protection against poisonous vapors created by a dragon's breath weapon (such as the chlorine gas of a green dragon).~
+Yondalla's Breath repels all noxious elements from poisonous vapors (including magically created vapors such as Cloudkill).  This spell will dismiss all clouds in the entire area that the caster is currently in.  The spell offers no protection against poisonous vapors created by a dragon's breath weapon (such as the chlorine gas of a green dragon).~
 @56   = ~Holy symbol of Yondalla~
-@57   = ~Only the most worthy and devoted servants of the Yondalla are granted these powerful holy symbols.
+@57   = ~Only the most worthy and devoted servants of Yondalla are granted these powerful holy symbols.
 
 STATISTICS:
 
@@ -99,7 +99,7 @@ STATISTICS:
    5% Magic Resistance while worn
    May cast "Nature's beauty" once per day
 
-Usuable By:
+Usable By:
 Nephele~
 @58   = ~Install Haer'Dalis Romance crossmod content~
 @59   = ~You do not appear to have Nephele installed~
