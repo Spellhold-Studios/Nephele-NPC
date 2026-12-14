@@ -12,7 +12,7 @@
 
 **Author:** K'aeloree  
 **Mod Forum:** <a href="http://www.shsforums.net/forum/608-nephele/">Nephele NPC</a><br /><br />
-<a href="nephele/nephele_readme.html">View the bundled HTML readme</a><br /><br />
+<a href="https://spellholdstudios.github.io/readmes/nephele_readme.html">Read the Readme</a><br /><br />
 
 
 <div align="center">
