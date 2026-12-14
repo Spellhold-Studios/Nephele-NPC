@@ -1,6 +1,6 @@
 APPEND LK#NEPJ
 
-IF ~Global("LK#Neph_haerdalisromance","GLOBAL",2)~ h1
+IF ~Global("LS_HaerdalisRomanceActive","GLOBAL",1) InParty("HaerDalis") !Dead("HaerDalis") Global("LK#Neph_haerdalisromance","GLOBAL",2)~ h1
   SAY @0
   ++ @1 DO ~SetGlobal("LK#Neph_haerdalisromance","GLOBAL",3)~ + h2
   ++ @2 DO ~SetGlobal("LK#Neph_haerdalisromance","GLOBAL",3)~ + h2

@@ -486,7 +486,10 @@ EXIT
 // Nalia 2
 // scripted - Nalia is sick; Jaheira/Cernd interjections, Nalia takes a dislike to Nephy
 CHAIN IF WEIGHT #-1
-~Global("LK#NepheleNalia","GLOBAL",2)~ THEN NALIAJ LK#NepheleNalia_2
+~InParty("Nephele")
+See("Nephele")
+!StateCheck("Nephele",CD_STATE_NOTVALID)
+Global("LK#NepheleNalia","GLOBAL",2)~ THEN NALIAJ LK#NepheleNalia_2
 @179
 DO ~SetGlobal("LK#NepheleNalia","GLOBAL",3)~
 == LK#NEPJ @180
@@ -525,7 +528,7 @@ See("Valygar")
 InParty("Nephele")
 !StateCheck("Nephele",CD_STATE_NOTVALID)
 CombatCounter(0)
-Global("LK#NepheleValygar","GLOBAL",0)~ THEN BLK#NEP LK#NepheleValygar_2
+Global("LK#NepheleValygar","GLOBAL",1)~ THEN BLK#NEP LK#NepheleValygar_2
 @195
 DO ~SetGlobal("LK#NepheleValygar","GLOBAL",2)~
 == BVALYGA @196
@@ -542,6 +545,17 @@ See("Viconia")
 InParty("Nephele")
 !StateCheck("Nephele",CD_STATE_NOTVALID)
 CombatCounter(0)
+OR(10)
+    AreaCheck("AR2200")
+    AreaCheck("AR2201")
+    AreaCheck("AR2202")
+    AreaCheck("AR2203")
+    AreaCheck("AR2204")
+    AreaCheck("AR2205")
+    AreaCheck("AR2206")
+    AreaCheck("AR2207")
+    AreaCheck("AR2209")
+    AreaCheck("AR2210")
 Global("LK#NepheleViconia","GLOBAL",0)~ THEN BLK#NEP LK#NepheleViconia_1
 @200
 DO ~SetGlobal("LK#NepheleViconia","GLOBAL",1)~
@@ -559,7 +573,7 @@ See("Viconia")
 InParty("Nephele")
 !StateCheck("Nephele",CD_STATE_NOTVALID)
 CombatCounter(0)
-GlobalGT("chapter","GLOBAL",%bg_chapter_5%)
+GlobalGT("chapter","GLOBAL",%bg2_chapter_5%)
 Global("LK#NepheleViconia","GLOBAL",1)~ THEN BLK#NEP LK#NepheleViconia_2
 @206
 DO ~SetGlobal("LK#NepheleViconia","GLOBAL",2)~

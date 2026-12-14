@@ -5,11 +5,13 @@ IF
     CombatCounter(0)
     !See([ENEMY])
     Global("LS_HaerdalisRomanceActive","GLOBAL",1)
-    GlobalGT("LS_HaerDalisLovetalks","GLOBAL",21)
+    InParty("HaerDalis")
+    !Dead("HaerDalis")
+    GlobalGT("LS_HaerDalisLovetalk","GLOBAL",21)
     Global("LK#Neph_haerdalisromance","GLOBAL",0)
 THEN
   RESPONSE #100
-    SetGlobalTimer("LK#Neph_haerdalisromanceTimer","GLOBAL",900)
+    RealSetGlobalTimer("LK#Neph_haerdalisromanceTimer","GLOBAL",900)
     SetGlobal("LK#Neph_haerdalisromance","GLOBAL",1)
 END
 
@@ -20,6 +22,9 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
+    Global("LS_HaerdalisRomanceActive","GLOBAL",1)
+    InParty("HaerDalis")
+    !Dead("HaerDalis")
     Global("LK#Neph_haerdalisromance","GLOBAL",1)
     RealGlobalTimerExpired("LK#Neph_haerdalisromanceTimer","GLOBAL")
 THEN
@@ -34,6 +39,9 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
+    Global("LS_HaerdalisRomanceActive","GLOBAL",1)
+    InParty("HaerDalis")
+    !Dead("HaerDalis")
     Global("LK#Neph_haerdalisromance","GLOBAL",2)
 THEN
   RESPONSE #100

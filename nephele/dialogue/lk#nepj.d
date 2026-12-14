@@ -4,11 +4,11 @@
 BEGIN LK#NEPJ
 
 // 1. Why adventure?
-IF ~Global("LK#NephFriendTalks","GLOBAL",2)~ LK#NF1_0
+IF ~Global("LK#NephFriendTalks","GLOBAL",2) Global("LK#NephUDFriendTalks","GLOBAL",0)~ LK#NF1_0
   SAY @0
-  ++ @1 DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ + LK#NF1_1
-  ++ @2 DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ + LK#NF1_1
-  ++ @3 DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ + LK#NF1_2
+  ++ @1 DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ + LK#NF1_1
+  ++ @2 DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ + LK#NF1_1
+  ++ @3 DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ + LK#NF1_2
 END
 
 IF ~~ LK#NF1_1
@@ -102,12 +102,12 @@ END
 
 
 // 2. PC's Past
-IF ~Global("LK#NephFriendTalks","GLOBAL",4)~ n2
+IF ~Global("LK#NephFriendTalks","GLOBAL",4) Global("LK#NephUDFriendTalks","GLOBAL",0)~ n2
   SAY @43
   = @44
-  ++ @45 DO ~IncrementGlobal("LK#NephFriendTalks","GLOBAL",1) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ + n2.1
-  ++ @46 DO ~IncrementGlobal("LK#NephFriendTalks","GLOBAL",1) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ + n2.2
-  ++ @47 DO ~IncrementGlobal("LK#NephFriendTalks","GLOBAL",1) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ + n2.3
+  ++ @45 DO ~IncrementGlobal("LK#NephFriendTalks","GLOBAL",1) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ + n2.1
+  ++ @46 DO ~IncrementGlobal("LK#NephFriendTalks","GLOBAL",1) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ + n2.2
+  ++ @47 DO ~IncrementGlobal("LK#NephFriendTalks","GLOBAL",1) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ + n2.3
 END
 
 IF ~~ n2.1
@@ -224,7 +224,7 @@ END
 
 
 // 3. Nephele's Family, Imoen
-IF ~Global("LK#NephFriendTalks","GLOBAL",6)~ LK#NF3
+IF ~Global("LK#NephFriendTalks","GLOBAL",6) Global("LK#NephUDFriendTalks","GLOBAL",0)~ LK#NF3
   SAY @93
   ++ @94 + nf3.2
   ++ @95 + nf3.2
@@ -271,7 +271,7 @@ END
 IF ~~ nf3.6
   SAY @116
   = @117
-  IF ~~ DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",7) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",7) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400) RealSetGlobalTimer("LK#NephCatchUpTimer","GLOBAL",3600)~ EXIT
 END
 
 IF ~~ nf3.7
@@ -299,13 +299,13 @@ END
 
 // Talk four: halflings in the world
 // Race: Halfling
-IF ~Global("LK#NephFriendTalks","GLOBAL",8) Race(Player1,HALFLING)~ nf4.halfling
+IF ~Global("LK#NephFriendTalks","GLOBAL",8) Global("LK#NephUDFriendTalks","GLOBAL",0) Race(Player1,HALFLING)~ nf4.halfling
   SAY @125
   IF ~~ + nf4.start
 END
 
 // Any other race
-IF ~Global("LK#NephFriendTalks","GLOBAL",8) !Race(Player1,HALFLING)~ nf4.not
+IF ~Global("LK#NephFriendTalks","GLOBAL",8) Global("LK#NephUDFriendTalks","GLOBAL",0) !Race(Player1,HALFLING)~ nf4.not
   SAY @126
   IF ~~ + nf4.start
 END
@@ -431,7 +431,7 @@ END
 
 
 // 5. Drowskin & Davrin
-IF ~Global("LK#NephFriendTalks","GLOBAL",10)~ nf5
+IF ~Global("LK#NephUDFriendTalks","GLOBAL",2) Global("PlayerLooksLikeDrow","GLOBAL",1) !GlobalGT("chapter","GLOBAL",%bg2_chapter_5%)~ nf5
   SAY @171
   ++ @172 + nf5.1
   ++ @173 + nf5.2
@@ -451,7 +451,7 @@ END
 
 IF ~~ nf5.3
   SAY @178
-  IF ~~ DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",11) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#NephUDFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephUDFriendTalksTimer","GLOBAL",5400)~ EXIT
 END
 
 IF ~~ nf5.4
@@ -469,18 +469,18 @@ END
 
 IF ~~ nf5.6
   SAY @185
-  IF ~~ DO ~IncrementGlobal("LK#NepheleAnnoyed","GLOBAL",1) SetGlobal("LK#NephFriendTalks","GLOBAL",11) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",3600)~ EXIT
+  IF ~~ DO ~IncrementGlobal("LK#NepheleAnnoyed","GLOBAL",1) SetGlobal("LK#NephUDFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephUDFriendTalksTimer","GLOBAL",3600)~ EXIT
 END
 
 IF ~~ nf5.7
   SAY @186
   = @187
-  IF ~~ DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",11) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",3600)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#NephUDFriendTalks","GLOBAL",3) RealSetGlobalTimer("LK#NephUDFriendTalksTimer","GLOBAL",3600)~ EXIT
 END
 
 
 // 6. Underdark
-IF ~Global("LK#NephFriendTalks","GLOBAL",12)~ nf6
+IF ~Global("LK#NephUDFriendTalks","GLOBAL",4) Global("PlayerLooksLikeDrow","GLOBAL",1) !GlobalGT("chapter","GLOBAL",%bg2_chapter_5%)~ nf6
   SAY @188
   ++ @189 + nf6.2
   ++ @190 + nf6.2
@@ -534,7 +534,7 @@ END
 
 IF ~~ nf6.9
   SAY @207
-  IF ~~ DO ~SetGlobal("LK#NephFriendTalks","GLOBAL",13) RealSetGlobalTimer("LK#NephFriendTalksTimer","GLOBAL",5400)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#NephUDFriendTalks","GLOBAL",5)~ EXIT
 END
 
 
@@ -929,7 +929,7 @@ END
 
 
 // Talk with Nephele re: Viconia romance
-IF ~Global("LK#NepheleViconiaRomance","GLOBAL",2)~ nvr
+IF ~Global("ViconiaRomanceActive","GLOBAL",2) InParty("Viconia") !Dead("Viconia") Global("LK#NepheleViconiaRomance","GLOBAL",2)~ nvr
   SAY @363
   ++ @364 + nvr.1
   ++ @365 + nvr.1
@@ -1070,17 +1070,17 @@ END
 
 IF ~~ ni.7
   SAY @416
-  IF ~~ DO ~IncrementGlobal("LK#NepheleInsulted","GLOBAL",1) SetGlobal("LK#NepheleInsultedTalk","GLOBAL",3)~ EXIT
+  IF ~~ DO ~IncrementGlobal("LK#NepheleAnnoyed","GLOBAL",1) SetGlobal("LK#NepheleInsultedTalk","GLOBAL",3)~ EXIT
 END
 
 IF ~~ ni.8
   SAY @417
-  IF ~~ DO ~SetGlobal("LK#NepheleInsultedTalk","GLOBAL",3) IncrementGlobal("LK#NepheleInsulted","GLOBAL",-1)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#NepheleInsultedTalk","GLOBAL",3) IncrementGlobal("LK#NepheleAnnoyed","GLOBAL",-1)~ EXIT
 END
 
 
 // Nephele insulted talk #2
-IF ~Global("LK#NepheleInsultedTalk2","GLOBAL",1)~ ni2
+IF ~Global("LK#NepheleInsultedTalk2","GLOBAL",1) Global("LK#NepheleInsultedTalk","GLOBAL",3) GlobalGT("LK#NepheleAnnoyed","GLOBAL",4)~ ni2
   SAY @418
   = @419
   IF ~~ DO ~DropInventory() LeaveParty() SetGlobal("LK#NepheleJoined","LOCALS",0) EscapeArea()~ EXIT
